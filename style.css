@@ -343,7 +343,10 @@ footer {
     }
 }
 
-/* PHOTO PAGE */
+
+/* =========================
+   PHOTO PAGE
+========================= */
 
 .photo-hero {
     padding: 100px 12%;
@@ -360,11 +363,13 @@ footer {
     color: #777;
 }
 
+/* 写真ギャラリー */
+
 .photo-gallery {
     padding: 70px 8%;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
+    gap: 20px;
 }
 
 .photo-item {
@@ -381,9 +386,13 @@ footer {
     transition: transform 0.4s ease;
 }
 
+/* マウスを乗せたとき */
+
 .photo-item:hover img {
     transform: scale(1.04);
 }
+
+/* スマートフォン対応 */
 
 @media (max-width: 700px) {
     .photo-hero {
@@ -397,6 +406,6 @@ footer {
     .photo-gallery {
         grid-template-columns: repeat(2, 1fr);
         padding: 40px 5%;
-        gap: 8px;
+        gap: 10px;
     }
 }
