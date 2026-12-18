@@ -343,9 +343,7 @@ footer {
     }
 }
 
-/* =========================
-   PHOTO PAGE
-========================= */
+/* PHOTO PAGE */
 
 /* PHOTO HERO */
 
@@ -364,7 +362,6 @@ footer {
     color: #777;
 }
 
-
 /* PHOTO GALLERY */
 
 .photo-gallery {
@@ -374,14 +371,12 @@ footer {
     gap: 30px 20px;
 }
 
-
 /* PHOTO ITEM */
 
 .photo-item {
     overflow: hidden;
     background: #fff;
 }
-
 
 /* PHOTO IMAGE */
 
@@ -393,13 +388,11 @@ footer {
     transition: transform 0.4s ease;
 }
 
-
 /* IMAGE HOVER */
 
 .photo-item:hover img {
     transform: scale(1.04);
 }
-
 
 /* PHOTO INFORMATION */
 
@@ -424,7 +417,6 @@ footer {
     color: #777;
     line-height: 1.8;
 }
-
 
 /* MOBILE */
 
