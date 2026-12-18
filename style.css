@@ -1,4 +1,8 @@
-/* BASIC */
+
+/* =========================
+   BASIC
+========================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -12,7 +16,11 @@ body {
     line-height: 1.8;
 }
 
-/* HEADER */
+
+/* =========================
+   HEADER
+========================= */
+
 .header {
     display: flex;
     justify-content: space-between;
@@ -39,9 +47,18 @@ body {
     color: #555;
     font-size: 12px;
     letter-spacing: 2px;
+    transition: color 0.3s ease;
 }
 
-/* HERO */
+.navigation a:hover {
+    color: #999;
+}
+
+
+/* =========================
+   HOME PAGE
+========================= */
+
 .hero {
     background: #f7f7f5;
     padding: 130px 12%;
@@ -73,9 +90,16 @@ body {
     text-decoration: none;
     font-size: 11px;
     letter-spacing: 2px;
+    transition: background 0.3s ease;
 }
 
-/* ARTICLES */
+.button:hover {
+    background: #555;
+}
+
+
+/* HOME ARTICLES */
+
 .latest {
     padding: 100px 12%;
 }
@@ -104,39 +128,10 @@ body {
     color: #777;
 }
 
-/* FOOTER */
-footer {
-    padding: 30px;
-    text-align: center;
-    background: #f7f7f5;
-    color: #999;
-    font-size: 12px;
-}
 
-/* MOBILE */
-@media (max-width: 600px) {
-    .header {
-        padding: 20px 5%;
-    }
-
-    .navigation {
-        gap: 12px;
-    }
-
-    .navigation a {
-        font-size: 10px;
-    }
-
-    .hero {
-        padding: 90px 8%;
-    }
-
-    .latest {
-        padding: 70px 8%;
-    }
-}
-
-/* BLOG PAGE */
+/* =========================
+   BLOG PAGE
+========================= */
 
 .blog-hero {
     background: #f7f7f5;
@@ -152,6 +147,7 @@ footer {
 .blog-hero > p:last-child {
     color: #777;
 }
+
 
 /* BLOG LIST */
 
@@ -209,28 +205,10 @@ footer {
     color: #777;
 }
 
-/* MOBILE BLOG */
 
-@media (max-width: 700px) {
-    .blog-hero {
-        padding: 75px 8%;
-    }
-
-    .blog-hero h1 {
-        font-size: 52px;
-    }
-
-    .blog-list {
-        padding: 65px 8%;
-    }
-
-    .blog-grid {
-        grid-template-columns: 1fr;
-        gap: 45px;
-    }
-}
-
-/* ABOUT PAGE */
+/* =========================
+   ABOUT PAGE
+========================= */
 
 .about-hero {
     padding: 100px 10%;
@@ -267,17 +245,10 @@ footer {
     margin-bottom: 20px;
 }
 
-@media (max-width: 768px) {
-    .about-hero h1 {
-        font-size: 46px;
-    }
 
-    .about-content {
-        padding: 60px 7%;
-    }
-}
-
-/* ARTICLE PAGE */
+/* =========================
+   ARTICLE PAGE
+========================= */
 
 .article-detail {
     max-width: 900px;
@@ -333,17 +304,10 @@ footer {
     letter-spacing: 1px;
 }
 
-@media (max-width: 768px) {
-    .article-header h1 {
-        font-size: 28px;
-    }
 
-    .article-detail {
-        padding: 50px 6%;
-    }
-}
-
-/* PHOTO PAGE */
+/* =========================
+   PHOTO PAGE
+========================= */
 
 /* PHOTO HERO */
 
@@ -376,6 +340,7 @@ footer {
 /* PHOTO ITEM */
 
 .photo-item {
+    min-width: 0;
     background: #fff;
 }
 
@@ -384,6 +349,7 @@ footer {
 
 .photo-thumb {
     overflow: hidden;
+    background: #f0f0ee;
 }
 
 .photo-thumb img {
@@ -427,9 +393,103 @@ footer {
 }
 
 
-/* MOBILE */
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 30px;
+    text-align: center;
+    background: #f7f7f5;
+    color: #999;
+    font-size: 12px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
 
 @media (max-width: 700px) {
+
+    /* HEADER */
+
+    .header {
+        padding: 20px 5%;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .navigation {
+        gap: 12px;
+    }
+
+    .navigation a {
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+
+    /* HOME */
+
+    .hero {
+        padding: 90px 8%;
+    }
+
+    .latest {
+        padding: 70px 8%;
+    }
+
+
+    /* BLOG */
+
+    .blog-hero {
+        padding: 75px 8%;
+    }
+
+    .blog-hero h1 {
+        font-size: 52px;
+    }
+
+    .blog-list {
+        padding: 65px 8%;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+
+    /* ABOUT */
+
+    .about-hero {
+        padding: 75px 8%;
+    }
+
+    .about-hero h1 {
+        font-size: 46px;
+    }
+
+    .about-content {
+        padding: 60px 7%;
+    }
+
+
+    /* ARTICLE */
+
+    .article-header h1 {
+        font-size: 28px;
+    }
+
+    .article-detail {
+        padding: 50px 6%;
+    }
+
+
+    /* PHOTO */
 
     .photo-hero {
         padding: 75px 8%;
